@@ -1,0 +1,15 @@
+{
+    "testEnvironment": "jest-environment-jsdom",
+    "testPathIgnorePatterns": ["<rootDir>/node_modules/"],
+    "transform": {
+        "^.+\\.(js|jsx)$": ["babel-jest", {
+            "presets": [
+                "@babel/preset-env",
+                ["@babel/preset-react", { "runtime": "automatic" }]
+            ]
+        }]
+    },
+    "moduleNameMapper": {
+        "\\.(css|less)$": "identity-obj-proxy"
+    }
+}
