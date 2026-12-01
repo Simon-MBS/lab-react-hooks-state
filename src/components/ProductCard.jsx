@@ -11,8 +11,9 @@ const ProductCard = ({ product, addToCart }) => {
       <p>Status: {product.inStock ? 'In Stock' : 'Out of Stock'}</p>
 
       <button
+        type="button"
         data-testid={'product-' + product.id}
-        onClick={() => addToCart(product)}
+        onClick={() => addToCart?.(product)}
       >
         Add to Cart
       </button>
